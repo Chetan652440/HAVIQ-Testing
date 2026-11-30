@@ -1,0 +1,9 @@
+{
+  "components" : [ {
+    "prefixes" : [ "force-app/main/default/lwc/haviq193FinalLwc/" ],
+    "required" : [ ],
+    "primary" : "force-app/main/default/lwc/haviq193FinalLwc/haviq193FinalLwc.js",
+    "label" : "LightningComponentBundle:haviq193FinalLwc"
+  } ],
+  "sourceBranch" : "dev"
+}
