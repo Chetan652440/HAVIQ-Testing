@@ -1,0 +1,3 @@
+force-app/main/default/aiAssistantTemplates
+force-app/main/default/aiScoringModelDefinitions
+force-app/main/default/batchProcessJobDefinitions
